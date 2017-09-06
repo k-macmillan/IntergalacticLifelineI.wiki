@@ -1,2 +1,2 @@
-Welcome to the IntergalacticLifelineI wiki!
+Welcome to the Intergalactic Lifeline I wiki!
 
